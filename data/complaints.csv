@@ -1,0 +1,1025 @@
+text,label
+"Hello, MFA code is not arriving, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 070 8033690, EMP-1256)",access
+"Since this morning software installation fails, can someone check?",application
+"Urgent: mouse stopped working, please help. Regards, Kamal Perera (kamal.perera@example.com, 070 3177250, EMP-3926)",hardware
+"Urgent: CRM freezes while saving a record, can someone check?",application
+"Hi team, no network in the meeting room,",network
+"Urgent: password expired and I am locked out, thanks. Regards, Kamal Perera (kamal.perera@example.com, 074 2293020, EMP-9128)",access
+"After yesterday's update password expired and I am locked out, it is blocking my work.",access
+"Hello, docking station does not detect the monitor, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 072 3322104, EMP-5341)",hardware
+"Since this morning keyboard keys are stuck, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 073 3520615, EMP-4062)",hardware
+"cannot sign in to email, please help.",access
+"Since this morning battery drains in an hour, thanks.",hardware
+"Since this morning report export button does nothing, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 073 1312439, EMP-5409)",application
+"Hello, battery drains in an hour, Regards, Ashan Fernando (ashan.fernando@example.com, 079 6524481, EMP-8359)",hardware
+"After yesterday's update no network in the meeting room, thanks. Regards, Nimali Silva (nimali.silva@example.com, 071 8658158, EMP-3184)",network
+"Urgent: Teams will not start after update,",application
+"Urgent: internet drops during calls, thanks.",network
+"Hello, Excel crashes when opening large files, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 074 5660240, EMP-3883)",application
+"Since this morning permission denied on the HR portal, please help.",access
+"After yesterday's update internet drops during calls, please help.",network
+"Hello, permission denied on the HR portal,",access
+"Urgent: account disabled after leave, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 071 9289690, EMP-3443)",access
+"Urgent: payroll app shows error 500, please help.",application
+"Hello, Teams will not start after update, Regards, Ashan Fernando (ashan.fernando@example.com, 077 3213242, EMP-2468)",application
+"printer is jamming, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 077 4535025, EMP-3641)",hardware
+"After yesterday's update internet drops during calls, can someone check?",network
+"Hello, cannot reach the file server, can someone check?",network
+"Hi team, cannot sign in to email, thanks.",access
+"Hello, getting an error again, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 077 9003857, EMP-5908)",hardware
+"Urgent: Teams will not start after update, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 075 9969540, EMP-6571)",application
+"Hi team, internet drops during calls, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 071 2514923, EMP-9307)",network
+"After yesterday's update payroll app shows error 500, thanks. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 074 9937547, EMP-8106)",application
+"Since this morning MFA code is not arriving, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 074 8377620, EMP-8619)",access
+"After yesterday's update WiFi is very slow on floor 3, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 071 5098412, EMP-7054)",network
+"After yesterday's update printer is jamming, thanks.",hardware
+"Urgent: cannot reach the file server, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 078 7913081, EMP-3950)",network
+"Since this morning DNS lookup fails for the intranet, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 074 6989032, EMP-1783)",network
+"Hello, payroll app shows error 500, it is blocking my work.",application
+"Since this morning password expired and I am locked out, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 073 5239295, EMP-3525)",access
+"Since this morning DNS lookup fails for the intranet, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 074 7542890, EMP-7865)",network
+"Hi team, report export button does nothing, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 078 4953366, EMP-4144)",application
+"Urgent: battery drains in an hour, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 072 6167981, EMP-7648)",hardware
+"Urgent: payroll app shows error 500, thanks.",application
+"After yesterday's update Teams will not start after update, it is blocking my work.",application
+"After yesterday's update WiFi is very slow on floor 3, thanks.",network
+"After yesterday's update need access to the finance shared folder, can someone check?",access
+"system is slow and I cannot work, it is blocking my work. Regards, Nimali Silva (nimali.silva@example.com, 074 5641409, EMP-9720)",hardware
+"Since this morning report export button does nothing, please help.",application
+"Since this morning Excel crashes when opening large files, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 076 1713315, EMP-4217)",application
+"Hi team, account disabled after leave, please help.",access
+"password expired and I am locked out, Regards, Nimali Silva (nimali.silva@example.com, 076 2760168, EMP-9381)",access
+"Hi team, software installation fails,",application
+"VPN keeps disconnecting, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 071 2458591, EMP-7912)",network
+"CRM freezes while saving a record, can someone check?",application
+"Hello, battery drains in an hour, please help. Regards, Nimali Silva (nimali.silva@example.com, 076 5641917, EMP-6889)",hardware
+"Hello, printer is jamming, please help. Regards, Kamal Perera (kamal.perera@example.com, 078 8738745, EMP-2198)",hardware
+"After yesterday's update Teams will not start after update,",application
+"Hello, Excel crashes when opening large files, please help.",application
+"After yesterday's update docking station does not detect the monitor, thanks. Regards, Kamal Perera (kamal.perera@example.com, 070 9766777, EMP-2930)",hardware
+"cannot reach the file server, can someone check?",network
+"no network in the meeting room, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 078 7070468, EMP-1298)",network
+"Urgent: cannot reach the file server, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 079 1878547, EMP-6482)",network
+"Urgent: payroll app shows error 500, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 078 6764913, EMP-9856)",application
+"report export button does nothing, it is blocking my work.",application
+"After yesterday's update password expired and I am locked out, thanks. Regards, Nimali Silva (nimali.silva@example.com, 072 6716988, EMP-3907)",access
+"Hi team, need access to the finance shared folder, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 074 6530194, EMP-5947)",access
+"Hi team, cannot reach the file server, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 079 4713925, EMP-2035)",network
+"cannot reach the file server,",network
+"After yesterday's update mouse stopped working, thanks.",hardware
+"Since this morning VPN keeps disconnecting, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 071 3698193, EMP-6403)",network
+"mouse stopped working,",hardware
+"Since this morning Teams will not start after update, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 079 6234607, EMP-8273)",application
+"Since this morning DNS lookup fails for the intranet, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 079 9363326, EMP-8242)",network
+"Hi team, mouse stopped working, please help.",hardware
+"WiFi is very slow on floor 3, can someone check?",network
+"mouse stopped working, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 076 4154127, EMP-2121)",hardware
+"Hi team, CRM freezes while saving a record, thanks.",application
+"cannot sign in to email, thanks.",access
+"Since this morning internet drops during calls, thanks.",network
+"Since this morning cannot sign in to email, please help. Regards, Nimali Silva (nimali.silva@example.com, 079 7528964, EMP-9856)",access
+"Since this morning software installation fails, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 075 4533682, EMP-8533)",application
+"Hi team, account disabled after leave, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 077 4280754, EMP-8501)",access
+"no network in the meeting room, it is blocking my work.",network
+"permission denied on the HR portal, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 078 9342928, EMP-8635)",access
+"After yesterday's update VPN keeps disconnecting, thanks.",network
+"Hi team, cannot sign in to email,",access
+"Since this morning printer is jamming,",hardware
+"Since this morning password expired and I am locked out, please help. Regards, Nimali Silva (nimali.silva@example.com, 072 8052503, EMP-7135)",access
+"Since this morning mouse stopped working, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 077 4887183, EMP-4666)",hardware
+"After yesterday's update permission denied on the HR portal, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 074 5485272, EMP-9428)",access
+"Since this morning WiFi is very slow on floor 3, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 076 5163555, EMP-5371)",network
+"VPN keeps disconnecting, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 070 1771600, EMP-6314)",network
+"permission denied on the HR portal, it is blocking my work. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 076 9644974, EMP-6372)",access
+"Hi team, report export button does nothing, it is blocking my work. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 072 1262233, EMP-8978)",application
+"Hello, WiFi is very slow on floor 3, Regards, Nimali Silva (nimali.silva@example.com, 071 1432519, EMP-3159)",network
+"Urgent: account disabled after leave, can someone check?",access
+"system is slow and I cannot work, please help.",hardware
+"CRM freezes while saving a record, thanks. Regards, Kamal Perera (kamal.perera@example.com, 072 4486033, EMP-5968)",application
+"payroll app shows error 500, Regards, Kamal Perera (kamal.perera@example.com, 076 4697107, EMP-8306)",application
+"Hello, DNS lookup fails for the intranet, please help.",network
+"Since this morning WiFi is very slow on floor 3, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 071 8121922, EMP-2293)",network
+"After yesterday's update printer is jamming, thanks. Regards, Nimali Silva (nimali.silva@example.com, 079 8659527, EMP-8126)",hardware
+"Urgent: DNS lookup fails for the intranet, thanks. Regards, Nimali Silva (nimali.silva@example.com, 071 8584017, EMP-3828)",network
+"Hi team, MFA code is not arriving, it is blocking my work.",access
+"Since this morning account disabled after leave, it is blocking my work. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 079 8517846, EMP-2442)",access
+"Urgent: mouse stopped working, Regards, Kamal Perera (kamal.perera@example.com, 074 6683095, EMP-9856)",hardware
+"report export button does nothing, it is blocking my work. Regards, Nimali Silva (nimali.silva@example.com, 075 8622050, EMP-2605)",application
+"After yesterday's update permission denied on the HR portal, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 073 6540893, EMP-2295)",access
+"Hello, keyboard keys are stuck, can someone check?",hardware
+"Urgent: password expired and I am locked out,",access
+"After yesterday's update printer is jamming, please help.",hardware
+"WiFi is very slow on floor 3, thanks.",network
+"mouse stopped working, thanks. Regards, Nimali Silva (nimali.silva@example.com, 079 4904421, EMP-5759)",hardware
+"WiFi is very slow on floor 3,",network
+"Hello, password expired and I am locked out, thanks. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 071 5266266, EMP-4209)",access
+"After yesterday's update no network in the meeting room, thanks. Regards, Nimali Silva (nimali.silva@example.com, 070 2843740, EMP-4125)",network
+"Hello, printer is jamming,",hardware
+"Hi team, docking station does not detect the monitor, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 077 5609255, EMP-9041)",hardware
+"After yesterday's update VPN keeps disconnecting, thanks. Regards, Nimali Silva (nimali.silva@example.com, 075 2367376, EMP-3317)",network
+"Hi team, docking station does not detect the monitor, thanks. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 079 6561881, EMP-7897)",hardware
+"After yesterday's update cannot reach the file server, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 079 4794319, EMP-8030)",network
+"Hello, software installation fails, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 073 6099302, EMP-7926)",application
+"Urgent: laptop screen is flickering, it is blocking my work. Regards, Nimali Silva (nimali.silva@example.com, 079 5551347, EMP-1869)",hardware
+"Hi team, system is slow and I cannot work,",access
+"DNS lookup fails for the intranet, thanks. Regards, Kamal Perera (kamal.perera@example.com, 073 7145971, EMP-6933)",network
+"After yesterday's update getting an error again, it is blocking my work.",application
+"Hi team, DNS lookup fails for the intranet, can someone check?",network
+"After yesterday's update docking station does not detect the monitor, thanks.",hardware
+"After yesterday's update account disabled after leave, Regards, Kamal Perera (kamal.perera@example.com, 074 7154919, EMP-9880)",access
+"Hello, cannot sign in to email, please help.",access
+"Hi team, account disabled after leave, it is blocking my work.",access
+"Since this morning WiFi is very slow on floor 3, Regards, Ashan Fernando (ashan.fernando@example.com, 078 7328534, EMP-8460)",network
+"Since this morning need access to the finance shared folder, can someone check?",access
+"Hello, something is not working on my computer, it is blocking my work.",network
+"Hi team, no network in the meeting room, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 078 2829622, EMP-8405)",network
+"MFA code is not arriving, thanks. Regards, Kamal Perera (kamal.perera@example.com, 078 9327450, EMP-4402)",access
+"Since this morning Excel crashes when opening large files, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 076 8424860, EMP-8531)",application
+"Hello, payroll app shows error 500, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 071 8277938, EMP-9755)",application
+"Since this morning getting an error again, thanks.",network
+"Urgent: battery drains in an hour, can someone check?",hardware
+"password expired and I am locked out, please help.",access
+"Hi team, keyboard keys are stuck, thanks. Regards, Kamal Perera (kamal.perera@example.com, 079 7519606, EMP-9026)",hardware
+"Hello, Teams will not start after update, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 074 1793880, EMP-3430)",application
+"Hello, battery drains in an hour,",hardware
+"Urgent: payroll app shows error 500, it is blocking my work.",application
+"Hello, account disabled after leave,",access
+"After yesterday's update Excel crashes when opening large files, can someone check?",application
+"Since this morning software installation fails, thanks.",application
+"Hi team, laptop screen is flickering, please help. Regards, Kamal Perera (kamal.perera@example.com, 073 7956372, EMP-7783)",hardware
+"After yesterday's update account disabled after leave, thanks. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 075 1483456, EMP-3140)",access
+"Hello, battery drains in an hour, thanks.",hardware
+"software installation fails, Regards, Nimali Silva (nimali.silva@example.com, 079 4908850, EMP-2180)",application
+"After yesterday's update mouse stopped working, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 076 6309796, EMP-5254)",hardware
+"Since this morning something is not working on my computer, Regards, Kamal Perera (kamal.perera@example.com, 074 5366937, EMP-8311)",network
+"Since this morning payroll app shows error 500, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 073 8566133, EMP-5068)",application
+"Since this morning keyboard keys are stuck,",hardware
+"Since this morning need access to the finance shared folder,",access
+"After yesterday's update laptop screen is flickering, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 076 3302852, EMP-2438)",hardware
+"After yesterday's update Teams will not start after update, can someone check?",application
+"Hello, cannot sign in to email, thanks.",access
+"After yesterday's update permission denied on the HR portal, can someone check?",access
+"need access to the finance shared folder, Regards, Ashan Fernando (ashan.fernando@example.com, 074 2022699, EMP-3869)",access
+"Urgent: need access to the finance shared folder, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 078 4071377, EMP-6499)",access
+"After yesterday's update VPN keeps disconnecting, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 074 4426900, EMP-6147)",network
+"Urgent: mouse stopped working, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 074 9170024, EMP-2783)",hardware
+"Since this morning docking station does not detect the monitor, Regards, Nimali Silva (nimali.silva@example.com, 079 1976175, EMP-2790)",hardware
+"Hello, payroll app shows error 500, Regards, Ashan Fernando (ashan.fernando@example.com, 076 1754700, EMP-9052)",application
+"Hi team, cannot sign in to email, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 078 6471499, EMP-5525)",access
+"After yesterday's update need access to the finance shared folder, thanks. Regards, Nimali Silva (nimali.silva@example.com, 072 4968669, EMP-6210)",access
+"After yesterday's update internet drops during calls, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 078 5218028, EMP-1188)",network
+"Since this morning permission denied on the HR portal, can someone check?",access
+"Since this morning need access to the finance shared folder, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 071 3644347, EMP-5984)",access
+"Since this morning printer is jamming, Regards, Kamal Perera (kamal.perera@example.com, 073 8926422, EMP-2279)",hardware
+"After yesterday's update software installation fails, Regards, Nimali Silva (nimali.silva@example.com, 070 3909968, EMP-6496)",application
+"Urgent: VPN keeps disconnecting, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 077 8411939, EMP-8244)",network
+"Hello, WiFi is very slow on floor 3, thanks.",network
+"Hi team, VPN keeps disconnecting, it is blocking my work. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 077 4586084, EMP-7570)",network
+"Since this morning docking station does not detect the monitor, thanks. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 076 4700926, EMP-5308)",hardware
+"Since this morning report export button does nothing, thanks. Regards, Nimali Silva (nimali.silva@example.com, 071 6865386, EMP-2533)",application
+"Since this morning need access to the finance shared folder, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 076 8899184, EMP-9806)",access
+"Excel crashes when opening large files, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 073 3347853, EMP-1584)",application
+"Since this morning getting an error again, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 077 1263935, EMP-1108)",access
+"Since this morning docking station does not detect the monitor, please help. Regards, Nimali Silva (nimali.silva@example.com, 075 2342843, EMP-1618)",hardware
+"After yesterday's update no network in the meeting room, Regards, Kamal Perera (kamal.perera@example.com, 079 9060593, EMP-3793)",network
+"After yesterday's update cannot reach the file server, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 072 9089795, EMP-4674)",network
+"After yesterday's update CRM freezes while saving a record, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 071 9723295, EMP-9064)",application
+"Since this morning payroll app shows error 500, thanks. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 074 6048065, EMP-2478)",application
+"Urgent: getting an error again, Regards, Nimali Silva (nimali.silva@example.com, 077 9706768, EMP-8245)",network
+"Since this morning cannot sign in to email, thanks.",access
+"need access to the finance shared folder, it is blocking my work.",access
+"Urgent: VPN keeps disconnecting, can someone check?",network
+"Since this morning report export button does nothing, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 070 3145327, EMP-9179)",application
+"Since this morning CRM freezes while saving a record, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 075 5811005, EMP-9274)",application
+"Since this morning internet drops during calls, it is blocking my work. Regards, Nimali Silva (nimali.silva@example.com, 076 4197911, EMP-9327)",network
+"Urgent: WiFi is very slow on floor 3, it is blocking my work.",network
+"Urgent: laptop screen is flickering, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 075 6991787, EMP-3100)",hardware
+"Urgent: internet drops during calls, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 071 9564488, EMP-2868)",network
+"Urgent: Teams will not start after update, can someone check?",application
+"Hi team, VPN keeps disconnecting, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 072 2006313, EMP-6400)",network
+"Hi team, payroll app shows error 500, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 076 9636236, EMP-7900)",application
+"Urgent: VPN keeps disconnecting, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 072 9459284, EMP-8668)",network
+"Since this morning system is slow and I cannot work, thanks. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 076 4116163, EMP-7227)",access
+"software installation fails, it is blocking my work.",application
+"Hi team, mouse stopped working, thanks. Regards, Kamal Perera (kamal.perera@example.com, 070 6217400, EMP-1721)",hardware
+"Since this morning VPN keeps disconnecting, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 071 6252285, EMP-8033)",network
+"Urgent: password expired and I am locked out, please help.",access
+"Since this morning Excel crashes when opening large files, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 071 1344134, EMP-4411)",application
+"Hi team, no network in the meeting room, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 075 3560856, EMP-8770)",network
+"Since this morning mouse stopped working, Regards, Kamal Perera (kamal.perera@example.com, 073 3645741, EMP-9190)",hardware
+"After yesterday's update docking station does not detect the monitor, thanks. Regards, Kamal Perera (kamal.perera@example.com, 074 6276424, EMP-1518)",hardware
+"Hello, laptop screen is flickering, Regards, Ashan Fernando (ashan.fernando@example.com, 078 1873301, EMP-3633)",hardware
+"Hello, Excel crashes when opening large files, Regards, Ashan Fernando (ashan.fernando@example.com, 075 7542286, EMP-4865)",application
+"Hi team, battery drains in an hour, please help. Regards, Nimali Silva (nimali.silva@example.com, 079 8479891, EMP-6826)",hardware
+"system is slow and I cannot work, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 079 1853212, EMP-5934)",hardware
+"Urgent: printer is jamming, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 079 1915141, EMP-9470)",hardware
+"Since this morning Teams will not start after update,",application
+"Since this morning mouse stopped working, it is blocking my work.",hardware
+"Hi team, docking station does not detect the monitor, thanks. Regards, Kamal Perera (kamal.perera@example.com, 073 3782393, EMP-9423)",hardware
+"MFA code is not arriving, please help. Regards, Kamal Perera (kamal.perera@example.com, 073 2225232, EMP-1742)",access
+"After yesterday's update need access to the finance shared folder, thanks.",access
+"getting an error again, please help. Regards, Kamal Perera (kamal.perera@example.com, 075 3579924, EMP-1473)",application
+"Since this morning system is slow and I cannot work,",application
+"Urgent: cannot sign in to email, thanks.",access
+"Urgent: battery drains in an hour, thanks.",hardware
+"Hi team, cannot sign in to email, Regards, Nimali Silva (nimali.silva@example.com, 076 2255447, EMP-2020)",access
+"After yesterday's update cannot sign in to email,",access
+"Since this morning cannot reach the file server, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 074 6144280, EMP-5118)",network
+"cannot reach the file server, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 074 9037616, EMP-4505)",network
+"battery drains in an hour, thanks.",hardware
+"Hi team, something is not working on my computer, please help. Regards, Nimali Silva (nimali.silva@example.com, 074 5203716, EMP-3399)",access
+"Urgent: VPN keeps disconnecting, please help. Regards, Kamal Perera (kamal.perera@example.com, 079 6578736, EMP-3185)",network
+"something is not working on my computer, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 078 9677559, EMP-5247)",access
+"After yesterday's update Excel crashes when opening large files, please help. Regards, Nimali Silva (nimali.silva@example.com, 077 6944195, EMP-1745)",application
+"Since this morning system is slow and I cannot work, can someone check?",hardware
+"Hi team, keyboard keys are stuck, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 070 3438977, EMP-1531)",hardware
+"Urgent: mouse stopped working, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 073 7387106, EMP-9331)",hardware
+"After yesterday's update cannot sign in to email, it is blocking my work. Regards, Nimali Silva (nimali.silva@example.com, 077 6271120, EMP-3910)",access
+"no network in the meeting room, please help.",network
+"Urgent: keyboard keys are stuck, it is blocking my work. Regards, Nimali Silva (nimali.silva@example.com, 079 6973148, EMP-3555)",hardware
+"Hello, Excel crashes when opening large files, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 077 9143364, EMP-8145)",application
+"Hi team, Excel crashes when opening large files, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 077 1314820, EMP-9154)",application
+"Since this morning password expired and I am locked out, can someone check?",access
+"mouse stopped working, it is blocking my work.",hardware
+"software installation fails, thanks.",application
+"Hello, printer is jamming, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 072 4086885, EMP-4617)",hardware
+"VPN keeps disconnecting, thanks. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 077 1908841, EMP-2612)",network
+"After yesterday's update battery drains in an hour, it is blocking my work.",hardware
+"Urgent: no network in the meeting room, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 076 3919694, EMP-5930)",network
+"Teams will not start after update, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 071 2345036, EMP-7400)",application
+"Hi team, internet drops during calls, Regards, Nimali Silva (nimali.silva@example.com, 074 3386328, EMP-2169)",network
+"Hi team, laptop screen is flickering, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 075 5888148, EMP-5382)",hardware
+"Hi team, printer is jamming, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 074 9994347, EMP-7939)",hardware
+"Urgent: internet drops during calls, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 075 6018975, EMP-7951)",network
+"Hi team, printer is jamming, please help. Regards, Nimali Silva (nimali.silva@example.com, 074 2181822, EMP-4729)",hardware
+"Urgent: mouse stopped working, thanks.",hardware
+"DNS lookup fails for the intranet,",network
+"Since this morning getting an error again, please help. Regards, Kamal Perera (kamal.perera@example.com, 071 3405308, EMP-7468)",application
+"After yesterday's update DNS lookup fails for the intranet, Regards, Ashan Fernando (ashan.fernando@example.com, 070 4026879, EMP-5477)",network
+"Hello, CRM freezes while saving a record, thanks.",application
+"Urgent: system is slow and I cannot work, Regards, Kamal Perera (kamal.perera@example.com, 078 7268704, EMP-4089)",hardware
+"report export button does nothing, can someone check?",application
+"Since this morning password expired and I am locked out,",access
+"report export button does nothing, please help. Regards, Nimali Silva (nimali.silva@example.com, 074 7824064, EMP-8306)",application
+"After yesterday's update VPN keeps disconnecting, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 075 2156902, EMP-9289)",network
+"WiFi is very slow on floor 3, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 079 3592974, EMP-4878)",network
+"After yesterday's update DNS lookup fails for the intranet, thanks. Regards, Kamal Perera (kamal.perera@example.com, 076 6407658, EMP-5102)",network
+"Hello, need access to the finance shared folder, please help.",access
+"Urgent: payroll app shows error 500, it is blocking my work. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 071 9586369, EMP-7462)",application
+"After yesterday's update WiFi is very slow on floor 3,",network
+"Since this morning report export button does nothing, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 079 5852800, EMP-3742)",application
+"After yesterday's update WiFi is very slow on floor 3, thanks. Regards, Kamal Perera (kamal.perera@example.com, 071 3564251, EMP-3621)",network
+"Urgent: laptop screen is flickering, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 073 9409604, EMP-5519)",hardware
+"Hello, report export button does nothing,",application
+"Since this morning docking station does not detect the monitor, please help.",hardware
+"After yesterday's update internet drops during calls,",network
+"password expired and I am locked out, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 077 5409307, EMP-6711)",access
+"Hello, DNS lookup fails for the intranet, Regards, Nimali Silva (nimali.silva@example.com, 072 3777286, EMP-8170)",network
+"Since this morning password expired and I am locked out, it is blocking my work.",access
+"After yesterday's update password expired and I am locked out, thanks. Regards, Nimali Silva (nimali.silva@example.com, 074 6098752, EMP-4974)",access
+"After yesterday's update payroll app shows error 500, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 071 5517895, EMP-1993)",application
+"Since this morning software installation fails, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 079 7005668, EMP-7336)",application
+"payroll app shows error 500, it is blocking my work. Regards, Nimali Silva (nimali.silva@example.com, 071 6048564, EMP-8592)",application
+"After yesterday's update software installation fails, please help.",application
+"Hi team, VPN keeps disconnecting, Regards, Nimali Silva (nimali.silva@example.com, 072 6413349, EMP-4694)",network
+"Hi team, DNS lookup fails for the intranet, Regards, Kamal Perera (kamal.perera@example.com, 070 9035982, EMP-7580)",network
+"Hello, need access to the finance shared folder, please help. Regards, Nimali Silva (nimali.silva@example.com, 074 9953825, EMP-1916)",access
+"Hello, WiFi is very slow on floor 3, thanks. Regards, Nimali Silva (nimali.silva@example.com, 073 1397023, EMP-4164)",network
+"Hello, docking station does not detect the monitor, can someone check?",hardware
+"After yesterday's update system is slow and I cannot work, it is blocking my work. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 070 6601074, EMP-1129)",application
+"Since this morning internet drops during calls, Regards, Nimali Silva (nimali.silva@example.com, 072 8258130, EMP-9238)",network
+"After yesterday's update need access to the finance shared folder, Regards, Nimali Silva (nimali.silva@example.com, 075 6086650, EMP-1251)",access
+"After yesterday's update account disabled after leave, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 070 9480665, EMP-4312)",access
+"Hi team, cannot reach the file server, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 070 5418934, EMP-9201)",network
+"Teams will not start after update, thanks.",application
+"Hi team, cannot sign in to email, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 070 3084353, EMP-3588)",access
+"Urgent: docking station does not detect the monitor, thanks.",hardware
+"Hi team, DNS lookup fails for the intranet, it is blocking my work.",network
+"Hi team, docking station does not detect the monitor, it is blocking my work.",hardware
+"Hi team, cannot reach the file server,",network
+"Hello, docking station does not detect the monitor, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 071 7707501, EMP-4562)",hardware
+"Hello, report export button does nothing, thanks.",application
+"Hi team, keyboard keys are stuck, thanks. Regards, Nimali Silva (nimali.silva@example.com, 074 1662507, EMP-8951)",hardware
+"After yesterday's update need access to the finance shared folder, it is blocking my work.",access
+"After yesterday's update docking station does not detect the monitor, please help.",hardware
+"CRM freezes while saving a record, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 077 4761958, EMP-3540)",application
+"Hi team, report export button does nothing, it is blocking my work. Regards, Nimali Silva (nimali.silva@example.com, 075 4359863, EMP-7623)",application
+"Hi team, Teams will not start after update,",application
+"Hi team, no network in the meeting room, thanks.",network
+"account disabled after leave, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 070 9769953, EMP-2744)",access
+"Hi team, payroll app shows error 500, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 073 1449886, EMP-4428)",application
+"Hi team, cannot reach the file server, Regards, Ashan Fernando (ashan.fernando@example.com, 079 7296605, EMP-7498)",network
+"need access to the finance shared folder, Regards, Ashan Fernando (ashan.fernando@example.com, 070 7401894, EMP-7349)",access
+"Urgent: internet drops during calls, can someone check?",network
+"Since this morning MFA code is not arriving, Regards, Kamal Perera (kamal.perera@example.com, 075 6749933, EMP-3996)",access
+"Urgent: keyboard keys are stuck, please help. Regards, Kamal Perera (kamal.perera@example.com, 070 7027124, EMP-2797)",hardware
+"Urgent: CRM freezes while saving a record, it is blocking my work. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 076 6202636, EMP-3151)",application
+"Urgent: Excel crashes when opening large files, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 076 8993331, EMP-5398)",application
+"battery drains in an hour, please help. Regards, Nimali Silva (nimali.silva@example.com, 079 1003092, EMP-3403)",hardware
+"Urgent: printer is jamming, thanks. Regards, Kamal Perera (kamal.perera@example.com, 073 1191837, EMP-7266)",hardware
+"After yesterday's update cannot sign in to email, please help.",access
+"Urgent: software installation fails, Regards, Nimali Silva (nimali.silva@example.com, 072 1631179, EMP-3949)",application
+"Since this morning DNS lookup fails for the intranet, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 070 1847927, EMP-5609)",network
+"After yesterday's update printer is jamming, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 076 9113963, EMP-4985)",hardware
+"Hi team, software installation fails, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 073 9717785, EMP-6503)",application
+"After yesterday's update Teams will not start after update, please help.",application
+"Since this morning internet drops during calls, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 072 9427047, EMP-6439)",network
+"report export button does nothing, please help. Regards, Nimali Silva (nimali.silva@example.com, 077 6816664, EMP-7883)",application
+"Hello, WiFi is very slow on floor 3, can someone check?",network
+"battery drains in an hour, thanks. Regards, Kamal Perera (kamal.perera@example.com, 072 3270069, EMP-7440)",hardware
+"Excel crashes when opening large files, thanks.",application
+"Hello, password expired and I am locked out, Regards, Kamal Perera (kamal.perera@example.com, 073 1771442, EMP-8729)",access
+"something is not working on my computer, Regards, Ashan Fernando (ashan.fernando@example.com, 078 9103837, EMP-3315)",hardware
+"Urgent: software installation fails, thanks.",application
+"Hi team, system is slow and I cannot work, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 074 6848796, EMP-3087)",hardware
+"Since this morning MFA code is not arriving, thanks.",access
+"After yesterday's update battery drains in an hour, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 078 2396723, EMP-2702)",hardware
+"Since this morning password expired and I am locked out, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 071 2694338, EMP-5687)",access
+"Hi team, report export button does nothing, Regards, Kamal Perera (kamal.perera@example.com, 072 2980707, EMP-4365)",application
+"Since this morning password expired and I am locked out, please help.",access
+"cannot reach the file server, please help.",network
+"Hello, VPN keeps disconnecting, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 072 1044891, EMP-7693)",network
+"docking station does not detect the monitor, it is blocking my work. Regards, Nimali Silva (nimali.silva@example.com, 072 1860847, EMP-7874)",hardware
+"After yesterday's update docking station does not detect the monitor, please help. Regards, Nimali Silva (nimali.silva@example.com, 079 1020136, EMP-8069)",hardware
+"Since this morning permission denied on the HR portal,",access
+"Urgent: DNS lookup fails for the intranet, it is blocking my work.",network
+"report export button does nothing, thanks. Regards, Kamal Perera (kamal.perera@example.com, 072 5406989, EMP-5917)",application
+"After yesterday's update CRM freezes while saving a record, can someone check?",application
+"Hello, password expired and I am locked out, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 072 8962169, EMP-6730)",access
+"Hello, Teams will not start after update, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 070 2542518, EMP-1931)",application
+"Urgent: password expired and I am locked out, please help. Regards, Kamal Perera (kamal.perera@example.com, 071 6734590, EMP-3787)",access
+"report export button does nothing, Regards, Kamal Perera (kamal.perera@example.com, 071 1234617, EMP-9664)",application
+"Hello, printer is jamming, thanks.",hardware
+"After yesterday's update something is not working on my computer, can someone check?",application
+"After yesterday's update cannot reach the file server, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 074 4477544, EMP-9011)",network
+"internet drops during calls, can someone check?",network
+"Hello, payroll app shows error 500, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 074 6835728, EMP-6770)",application
+"laptop screen is flickering, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 074 3916715, EMP-7171)",hardware
+"Urgent: Excel crashes when opening large files, please help. Regards, Nimali Silva (nimali.silva@example.com, 079 2073030, EMP-2742)",application
+"Since this morning password expired and I am locked out, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 070 9504862, EMP-4648)",access
+"Hi team, MFA code is not arriving, it is blocking my work. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 077 9597330, EMP-7685)",access
+"keyboard keys are stuck, it is blocking my work.",hardware
+"Since this morning CRM freezes while saving a record, thanks.",application
+"Urgent: no network in the meeting room,",network
+"mouse stopped working, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 071 3206973, EMP-4026)",hardware
+"After yesterday's update battery drains in an hour, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 071 5283960, EMP-7408)",hardware
+"Since this morning printer is jamming, thanks.",hardware
+"Teams will not start after update, can someone check?",application
+"Since this morning password expired and I am locked out, please help. Regards, Kamal Perera (kamal.perera@example.com, 074 3946849, EMP-2956)",access
+"Hi team, need access to the finance shared folder, Regards, Nimali Silva (nimali.silva@example.com, 074 1548532, EMP-5503)",access
+"Hi team, VPN keeps disconnecting, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 074 7191135, EMP-8753)",network
+"Urgent: cannot sign in to email, please help. Regards, Kamal Perera (kamal.perera@example.com, 074 7668395, EMP-8715)",access
+"CRM freezes while saving a record, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 077 5447210, EMP-6592)",application
+"Since this morning getting an error again, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 076 9254874, EMP-1981)",access
+"Urgent: CRM freezes while saving a record, please help.",application
+"Hi team, software installation fails, please help.",application
+"Urgent: no network in the meeting room, Regards, Nimali Silva (nimali.silva@example.com, 071 5049282, EMP-7658)",network
+"Urgent: CRM freezes while saving a record, Regards, Kamal Perera (kamal.perera@example.com, 072 6952931, EMP-7219)",application
+"mouse stopped working, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 071 2603125, EMP-2045)",hardware
+"Hello, cannot reach the file server, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 073 8796514, EMP-7209)",network
+"Urgent: printer is jamming, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 079 4337963, EMP-9821)",hardware
+"After yesterday's update MFA code is not arriving, it is blocking my work.",access
+"Hi team, CRM freezes while saving a record, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 070 7803292, EMP-2936)",application
+"Hello, account disabled after leave, Regards, Nimali Silva (nimali.silva@example.com, 073 1995859, EMP-6747)",access
+"Hello, MFA code is not arriving, thanks.",access
+"Urgent: WiFi is very slow on floor 3, can someone check?",network
+"Urgent: mouse stopped working, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 076 7628900, EMP-1504)",hardware
+"payroll app shows error 500, can someone check?",application
+"After yesterday's update mouse stopped working, it is blocking my work.",hardware
+"Hello, cannot reach the file server, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 078 8175395, EMP-1158)",network
+"Urgent: Excel crashes when opening large files, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 077 4366669, EMP-7432)",application
+"Hi team, DNS lookup fails for the intranet, Regards, Kamal Perera (kamal.perera@example.com, 071 7089806, EMP-6038)",network
+"Hi team, keyboard keys are stuck, can someone check?",hardware
+"Since this morning WiFi is very slow on floor 3, Regards, Ashan Fernando (ashan.fernando@example.com, 077 1388833, EMP-2475)",network
+"After yesterday's update laptop screen is flickering, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 073 5514342, EMP-3994)",hardware
+"Urgent: report export button does nothing, please help.",application
+"After yesterday's update account disabled after leave, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 078 5742531, EMP-5890)",access
+"Urgent: MFA code is not arriving, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 070 7779646, EMP-6236)",access
+"Urgent: cannot sign in to email, can someone check?",access
+"WiFi is very slow on floor 3, it is blocking my work.",network
+"Hi team, need access to the finance shared folder, thanks.",access
+"After yesterday's update internet drops during calls, Regards, Nimali Silva (nimali.silva@example.com, 072 5886733, EMP-8032)",network
+"Since this morning laptop screen is flickering, Regards, Ashan Fernando (ashan.fernando@example.com, 077 9785019, EMP-6084)",hardware
+"Hi team, docking station does not detect the monitor, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 071 9733844, EMP-6119)",hardware
+"docking station does not detect the monitor, please help.",hardware
+"battery drains in an hour, please help. Regards, Nimali Silva (nimali.silva@example.com, 074 2920326, EMP-1249)",hardware
+"Hi team, keyboard keys are stuck, please help.",hardware
+"After yesterday's update laptop screen is flickering, can someone check?",hardware
+"Hi team, WiFi is very slow on floor 3, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 079 8015136, EMP-5067)",network
+"cannot sign in to email, can someone check?",access
+"Hi team, battery drains in an hour, thanks.",hardware
+"Urgent: internet drops during calls, thanks. Regards, Nimali Silva (nimali.silva@example.com, 070 3649811, EMP-7666)",network
+"Since this morning keyboard keys are stuck, it is blocking my work.",hardware
+"Urgent: cannot sign in to email,",access
+"Since this morning permission denied on the HR portal, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 072 8033593, EMP-4267)",access
+"need access to the finance shared folder,",access
+"Hello, keyboard keys are stuck,",hardware
+"DNS lookup fails for the intranet, please help.",network
+"permission denied on the HR portal, thanks.",access
+"Since this morning account disabled after leave,",access
+"After yesterday's update getting an error again, thanks.",hardware
+"Hi team, mouse stopped working, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 076 6924499, EMP-7474)",hardware
+"After yesterday's update DNS lookup fails for the intranet, can someone check?",network
+"Since this morning VPN keeps disconnecting, thanks. Regards, Kamal Perera (kamal.perera@example.com, 075 3488628, EMP-2076)",network
+"Hi team, system is slow and I cannot work, thanks.",access
+"Hello, payroll app shows error 500, please help. Regards, Kamal Perera (kamal.perera@example.com, 071 4947676, EMP-8287)",application
+"After yesterday's update MFA code is not arriving, please help. Regards, Kamal Perera (kamal.perera@example.com, 071 6767862, EMP-9871)",access
+"printer is jamming, thanks. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 078 4543617, EMP-3841)",hardware
+"After yesterday's update MFA code is not arriving, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 073 4796108, EMP-6641)",access
+"password expired and I am locked out, can someone check?",access
+"Hi team, printer is jamming, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 075 7295495, EMP-9753)",hardware
+"Hello, docking station does not detect the monitor, Regards, Ashan Fernando (ashan.fernando@example.com, 079 1457985, EMP-5699)",hardware
+"CRM freezes while saving a record, please help.",application
+"Urgent: mouse stopped working, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 073 2894625, EMP-4866)",hardware
+"After yesterday's update Teams will not start after update, Regards, Ashan Fernando (ashan.fernando@example.com, 072 1981641, EMP-3394)",application
+"Since this morning docking station does not detect the monitor, thanks. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 079 3394312, EMP-3979)",hardware
+"Since this morning CRM freezes while saving a record, it is blocking my work.",application
+"Urgent: printer is jamming, thanks.",hardware
+"Since this morning internet drops during calls, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 075 2425342, EMP-1861)",network
+"Urgent: software installation fails, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 077 1685757, EMP-6989)",application
+"software installation fails, thanks. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 072 6423167, EMP-7513)",application
+"Since this morning Teams will not start after update, it is blocking my work. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 070 3532555, EMP-1947)",application
+"Hi team, Teams will not start after update, it is blocking my work.",application
+"Since this morning cannot reach the file server, it is blocking my work.",network
+"Hi team, docking station does not detect the monitor, Regards, Kamal Perera (kamal.perera@example.com, 075 9436204, EMP-2738)",hardware
+"After yesterday's update permission denied on the HR portal, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 072 3804559, EMP-4471)",access
+"Since this morning payroll app shows error 500, thanks. Regards, Kamal Perera (kamal.perera@example.com, 073 8640887, EMP-8755)",application
+"Hello, battery drains in an hour, please help. Regards, Nimali Silva (nimali.silva@example.com, 070 4469093, EMP-9485)",hardware
+"Since this morning software installation fails, please help.",application
+"Urgent: WiFi is very slow on floor 3, Regards, Ashan Fernando (ashan.fernando@example.com, 077 9132114, EMP-2989)",network
+"After yesterday's update CRM freezes while saving a record, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 077 3325723, EMP-7641)",application
+"Hello, battery drains in an hour, can someone check?",hardware
+"Urgent: laptop screen is flickering, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 070 4905912, EMP-2477)",hardware
+"Hi team, cannot reach the file server, please help.",network
+"Urgent: DNS lookup fails for the intranet, please help.",network
+"Hello, no network in the meeting room, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 073 4630331, EMP-8933)",network
+"Urgent: WiFi is very slow on floor 3, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 079 8187926, EMP-7543)",network
+"laptop screen is flickering, please help.",hardware
+"Hi team, cannot sign in to email, please help.",access
+"Hello, report export button does nothing, thanks. Regards, Nimali Silva (nimali.silva@example.com, 078 8417942, EMP-6656)",application
+"After yesterday's update permission denied on the HR portal, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 070 6349877, EMP-4588)",access
+"Since this morning account disabled after leave, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 072 2740017, EMP-7816)",access
+"Urgent: internet drops during calls, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 074 6709938, EMP-5581)",network
+"report export button does nothing, Regards, Nimali Silva (nimali.silva@example.com, 076 6687440, EMP-9863)",application
+"Since this morning need access to the finance shared folder, it is blocking my work. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 076 1489765, EMP-4232)",access
+"Hello, Excel crashes when opening large files, thanks.",application
+"Hello, CRM freezes while saving a record, can someone check?",application
+"Hi team, system is slow and I cannot work, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 077 7796309, EMP-8974)",application
+"After yesterday's update something is not working on my computer, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 070 3126655, EMP-7897)",network
+"Hi team, cannot sign in to email, it is blocking my work. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 075 5520117, EMP-7828)",access
+"Hi team, MFA code is not arriving, thanks. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 075 8385715, EMP-6484)",access
+"Since this morning Teams will not start after update, please help.",application
+"Since this morning MFA code is not arriving,",access
+"Hello, Teams will not start after update, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 074 1353566, EMP-1570)",application
+"Hi team, laptop screen is flickering,",hardware
+"After yesterday's update payroll app shows error 500, can someone check?",application
+"After yesterday's update DNS lookup fails for the intranet, Regards, Kamal Perera (kamal.perera@example.com, 073 5970190, EMP-4727)",network
+"Hi team, getting an error again, thanks.",application
+"Hello, need access to the finance shared folder, can someone check?",access
+"Since this morning WiFi is very slow on floor 3, please help.",network
+"Hello, keyboard keys are stuck, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 071 1914996, EMP-4982)",hardware
+"Hi team, CRM freezes while saving a record, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 076 3934217, EMP-8571)",application
+"battery drains in an hour, it is blocking my work. Regards, Nimali Silva (nimali.silva@example.com, 079 5882155, EMP-3193)",hardware
+"software installation fails, thanks. Regards, Nimali Silva (nimali.silva@example.com, 070 4856420, EMP-4000)",application
+"Urgent: MFA code is not arriving, it is blocking my work. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 079 9236745, EMP-3516)",access
+"need access to the finance shared folder, please help.",access
+"Since this morning password expired and I am locked out, thanks.",access
+"Urgent: laptop screen is flickering, thanks.",hardware
+"Urgent: Teams will not start after update, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 073 2542796, EMP-2552)",application
+"After yesterday's update docking station does not detect the monitor, can someone check?",hardware
+"Urgent: password expired and I am locked out, Regards, Ashan Fernando (ashan.fernando@example.com, 076 1207041, EMP-5781)",access
+"Hi team, account disabled after leave, thanks. Regards, Kamal Perera (kamal.perera@example.com, 074 6272037, EMP-1202)",access
+"Hi team, DNS lookup fails for the intranet, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 079 9164342, EMP-9633)",network
+"After yesterday's update battery drains in an hour, thanks. Regards, Nimali Silva (nimali.silva@example.com, 072 8126489, EMP-1121)",hardware
+"Hello, VPN keeps disconnecting, it is blocking my work.",network
+"After yesterday's update cannot reach the file server, thanks. Regards, Nimali Silva (nimali.silva@example.com, 076 7534336, EMP-1320)",network
+"Hi team, software installation fails, thanks.",application
+"VPN keeps disconnecting,",network
+"Urgent: permission denied on the HR portal, please help.",access
+"Hi team, mouse stopped working, Regards, Kamal Perera (kamal.perera@example.com, 073 5885179, EMP-8201)",hardware
+"Hello, VPN keeps disconnecting,",network
+"Urgent: account disabled after leave, it is blocking my work. Regards, Nimali Silva (nimali.silva@example.com, 076 5122665, EMP-9180)",access
+"Urgent: docking station does not detect the monitor, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 075 8604827, EMP-8987)",hardware
+"Hello, DNS lookup fails for the intranet, Regards, Nimali Silva (nimali.silva@example.com, 075 3475548, EMP-1046)",network
+"After yesterday's update account disabled after leave, please help.",access
+"Hello, account disabled after leave, thanks.",access
+"Urgent: need access to the finance shared folder, please help.",access
+"Urgent: software installation fails, thanks. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 075 7477894, EMP-7108)",application
+"Urgent: printer is jamming, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 079 5369510, EMP-2006)",hardware
+"Urgent: account disabled after leave, thanks. Regards, Nimali Silva (nimali.silva@example.com, 073 5646746, EMP-2380)",access
+"report export button does nothing, please help.",application
+"Hi team, DNS lookup fails for the intranet, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 075 7241348, EMP-8273)",network
+"After yesterday's update docking station does not detect the monitor, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 078 4690350, EMP-4012)",hardware
+"After yesterday's update no network in the meeting room, Regards, Kamal Perera (kamal.perera@example.com, 070 2362693, EMP-1744)",network
+"Since this morning system is slow and I cannot work, it is blocking my work.",hardware
+"Since this morning Teams will not start after update, it is blocking my work.",application
+"Hello, need access to the finance shared folder, thanks.",access
+"Hello, no network in the meeting room, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 078 4684531, EMP-6313)",network
+"Hi team, mouse stopped working, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 075 9219709, EMP-7445)",hardware
+"After yesterday's update payroll app shows error 500, Regards, Kamal Perera (kamal.perera@example.com, 078 6238726, EMP-9541)",application
+"Urgent: cannot reach the file server, thanks. Regards, Nimali Silva (nimali.silva@example.com, 078 7138070, EMP-9697)",network
+"After yesterday's update keyboard keys are stuck, thanks.",hardware
+"Hi team, battery drains in an hour, it is blocking my work. Regards, Nimali Silva (nimali.silva@example.com, 077 2512963, EMP-5097)",hardware
+"Hello, permission denied on the HR portal, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 072 9796063, EMP-1474)",access
+"CRM freezes while saving a record, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 076 6974321, EMP-8795)",application
+"CRM freezes while saving a record, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 075 3311438, EMP-3014)",application
+"Urgent: cannot sign in to email, Regards, Ashan Fernando (ashan.fernando@example.com, 079 3384080, EMP-4084)",access
+"Urgent: mouse stopped working,",hardware
+"cannot reach the file server, it is blocking my work.",network
+"After yesterday's update software installation fails, Regards, Kamal Perera (kamal.perera@example.com, 074 1726143, EMP-2085)",application
+"Excel crashes when opening large files,",application
+"Urgent: CRM freezes while saving a record, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 073 5154272, EMP-4844)",application
+"Since this morning account disabled after leave, thanks.",access
+"Since this morning permission denied on the HR portal, it is blocking my work. Regards, Nimali Silva (nimali.silva@example.com, 071 9180249, EMP-6449)",access
+"After yesterday's update mouse stopped working, Regards, Kamal Perera (kamal.perera@example.com, 075 7398370, EMP-2857)",hardware
+"battery drains in an hour, it is blocking my work.",hardware
+"Hi team, keyboard keys are stuck, thanks. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 074 3612506, EMP-5973)",hardware
+"Urgent: CRM freezes while saving a record, thanks. Regards, Kamal Perera (kamal.perera@example.com, 077 7164643, EMP-3937)",application
+"Since this morning WiFi is very slow on floor 3, thanks. Regards, Nimali Silva (nimali.silva@example.com, 075 3410360, EMP-6121)",network
+"Hi team, keyboard keys are stuck, it is blocking my work. Regards, Nimali Silva (nimali.silva@example.com, 078 7802428, EMP-1305)",hardware
+"need access to the finance shared folder, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 078 7929943, EMP-7102)",access
+"After yesterday's update mouse stopped working, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 079 2189067, EMP-1214)",hardware
+"Hi team, battery drains in an hour, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 073 6297082, EMP-7757)",hardware
+"Urgent: password expired and I am locked out, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 076 3244614, EMP-6615)",access
+"Urgent: payroll app shows error 500, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 070 9049422, EMP-5994)",application
+"Hello, permission denied on the HR portal, please help. Regards, Nimali Silva (nimali.silva@example.com, 071 1200603, EMP-2010)",access
+"After yesterday's update cannot sign in to email, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 072 2530298, EMP-5066)",access
+"Hello, cannot sign in to email, Regards, Ashan Fernando (ashan.fernando@example.com, 072 4138993, EMP-6154)",access
+"Since this morning need access to the finance shared folder, please help.",access
+"Teams will not start after update, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 073 4930196, EMP-9090)",application
+"CRM freezes while saving a record, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 074 2046686, EMP-7271)",application
+"Hi team, permission denied on the HR portal, can someone check?",access
+"no network in the meeting room, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 070 7121355, EMP-3153)",network
+"Since this morning internet drops during calls, can someone check?",network
+"Hi team, password expired and I am locked out, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 078 7363203, EMP-4762)",access
+"need access to the finance shared folder, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 070 2568678, EMP-7640)",access
+"Since this morning payroll app shows error 500, please help.",application
+"Since this morning Excel crashes when opening large files, Regards, Kamal Perera (kamal.perera@example.com, 075 8109870, EMP-8780)",application
+"Hi team, software installation fails, it is blocking my work. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 074 7087698, EMP-2999)",application
+"After yesterday's update Excel crashes when opening large files, thanks.",application
+"After yesterday's update keyboard keys are stuck, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 070 2871488, EMP-3860)",hardware
+"Hello, internet drops during calls, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 070 8688755, EMP-2638)",network
+"laptop screen is flickering, thanks.",hardware
+"Since this morning cannot reach the file server, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 076 3768991, EMP-8657)",network
+"Hello, docking station does not detect the monitor, it is blocking my work. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 075 2503148, EMP-2843)",hardware
+"Hi team, internet drops during calls, please help. Regards, Kamal Perera (kamal.perera@example.com, 079 1899411, EMP-3485)",network
+"Urgent: Teams will not start after update, thanks. Regards, Nimali Silva (nimali.silva@example.com, 072 9886057, EMP-7909)",application
+"Hi team, password expired and I am locked out, Regards, Kamal Perera (kamal.perera@example.com, 073 1742169, EMP-7590)",access
+"Since this morning WiFi is very slow on floor 3, can someone check?",network
+"After yesterday's update keyboard keys are stuck, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 077 9088465, EMP-1108)",hardware
+"Since this morning something is not working on my computer, please help. Regards, Kamal Perera (kamal.perera@example.com, 073 3190059, EMP-1235)",application
+"permission denied on the HR portal, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 075 3225862, EMP-3913)",access
+"Hello, docking station does not detect the monitor, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 073 6283223, EMP-1355)",hardware
+"VPN keeps disconnecting, can someone check?",network
+"need access to the finance shared folder, can someone check?",access
+"Hello, cannot reach the file server, please help.",network
+"Hello, need access to the finance shared folder,",access
+"Urgent: no network in the meeting room, thanks. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 070 4265774, EMP-6939)",network
+"Hello, software installation fails, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 075 8038277, EMP-6832)",application
+"Since this morning docking station does not detect the monitor, it is blocking my work. Regards, Nimali Silva (nimali.silva@example.com, 070 9975319, EMP-1362)",hardware
+"Hello, CRM freezes while saving a record, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 071 3647821, EMP-5089)",application
+"MFA code is not arriving,",access
+"Since this morning account disabled after leave, thanks. Regards, Nimali Silva (nimali.silva@example.com, 075 2990334, EMP-3924)",access
+"After yesterday's update permission denied on the HR portal, it is blocking my work.",access
+"Hi team, MFA code is not arriving, thanks. Regards, Kamal Perera (kamal.perera@example.com, 077 8673695, EMP-9260)",access
+"Urgent: cannot sign in to email, it is blocking my work.",access
+"Hi team, password expired and I am locked out, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 072 2543145, EMP-6432)",access
+"Hi team, CRM freezes while saving a record, can someone check?",application
+"Hello, laptop screen is flickering, thanks.",hardware
+"Hi team, need access to the finance shared folder, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 075 4340507, EMP-5488)",access
+"Hello, MFA code is not arriving, please help.",access
+"Hello, permission denied on the HR portal, can someone check?",access
+"Hello, docking station does not detect the monitor, thanks.",hardware
+"Urgent: MFA code is not arriving, can someone check?",access
+"After yesterday's update no network in the meeting room, please help.",network
+"Since this morning Excel crashes when opening large files, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 078 1564059, EMP-7974)",application
+"password expired and I am locked out, thanks.",access
+"Hi team, printer is jamming, it is blocking my work.",hardware
+"Hi team, report export button does nothing, Regards, Nimali Silva (nimali.silva@example.com, 077 4491484, EMP-5528)",application
+"permission denied on the HR portal, please help.",access
+"Hi team, Excel crashes when opening large files, Regards, Nimali Silva (nimali.silva@example.com, 071 4091420, EMP-5150)",application
+"Hello, DNS lookup fails for the intranet, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 077 5283671, EMP-1153)",network
+"Since this morning VPN keeps disconnecting, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 077 3566765, EMP-8135)",network
+"Hi team, battery drains in an hour, it is blocking my work. Regards, Nimali Silva (nimali.silva@example.com, 072 9600719, EMP-1642)",hardware
+"Since this morning VPN keeps disconnecting, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 070 1155477, EMP-5888)",network
+"Hi team, battery drains in an hour, please help.",hardware
+"After yesterday's update DNS lookup fails for the intranet, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 071 2919549, EMP-4522)",network
+"Hi team, payroll app shows error 500, thanks. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 076 4766269, EMP-1339)",application
+"Hi team, Excel crashes when opening large files, please help.",application
+"Hello, account disabled after leave, can someone check?",access
+"After yesterday's update MFA code is not arriving,",access
+"Hello, VPN keeps disconnecting, it is blocking my work. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 070 7054838, EMP-7044)",network
+"Urgent: Excel crashes when opening large files, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 074 7300065, EMP-2981)",application
+"Since this morning VPN keeps disconnecting, Regards, Ashan Fernando (ashan.fernando@example.com, 079 2993318, EMP-3108)",network
+"After yesterday's update account disabled after leave, thanks.",access
+"Hi team, internet drops during calls, thanks.",network
+"Teams will not start after update, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 074 9368933, EMP-7937)",application
+"internet drops during calls, thanks.",network
+"Hi team, software installation fails, please help. Regards, Nimali Silva (nimali.silva@example.com, 077 1157090, EMP-4629)",application
+"Urgent: CRM freezes while saving a record, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 076 4204501, EMP-5896)",application
+"Hi team, need access to the finance shared folder, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 072 2772642, EMP-3693)",access
+"Hi team, laptop screen is flickering, thanks.",hardware
+"Hello, cannot sign in to email, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 070 8607331, EMP-3161)",access
+"MFA code is not arriving, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 078 1815153, EMP-1785)",access
+"Hello, password expired and I am locked out, thanks. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 075 8592234, EMP-2868)",access
+"Since this morning account disabled after leave, can someone check?",access
+"Hello, docking station does not detect the monitor, it is blocking my work.",hardware
+"Urgent: MFA code is not arriving, it is blocking my work. Regards, Nimali Silva (nimali.silva@example.com, 072 2147756, EMP-9691)",access
+"Urgent: MFA code is not arriving, thanks.",access
+"Since this morning VPN keeps disconnecting, please help.",network
+"Teams will not start after update, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 077 6101655, EMP-3161)",application
+"Hi team, mouse stopped working, it is blocking my work.",hardware
+"need access to the finance shared folder, Regards, Nimali Silva (nimali.silva@example.com, 071 7499587, EMP-6273)",access
+"Urgent: mouse stopped working, thanks. Regards, Kamal Perera (kamal.perera@example.com, 079 6039762, EMP-1612)",hardware
+"Since this morning Excel crashes when opening large files, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 072 4626649, EMP-8454)",application
+"Hi team, MFA code is not arriving, thanks.",access
+"Urgent: docking station does not detect the monitor,",hardware
+"Urgent: cannot reach the file server, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 072 3167376, EMP-7229)",network
+"payroll app shows error 500, thanks.",application
+"Since this morning software installation fails, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 077 8318725, EMP-1340)",application
+"Hello, password expired and I am locked out, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 076 8197852, EMP-8821)",access
+"Hello, Teams will not start after update, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 077 9290445, EMP-2941)",application
+"Urgent: system is slow and I cannot work, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 075 4569422, EMP-9361)",application
+"Since this morning password expired and I am locked out, it is blocking my work. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 072 1915467, EMP-1190)",access
+"After yesterday's update report export button does nothing, it is blocking my work. Regards, Nimali Silva (nimali.silva@example.com, 076 6659678, EMP-7586)",application
+"Hello, docking station does not detect the monitor, it is blocking my work. Regards, Nimali Silva (nimali.silva@example.com, 071 4136946, EMP-3847)",hardware
+"Hello, Teams will not start after update, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 074 3290115, EMP-2820)",application
+"After yesterday's update account disabled after leave, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 076 9799030, EMP-6222)",access
+"After yesterday's update keyboard keys are stuck, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 074 3690116, EMP-2128)",hardware
+"Hello, cannot reach the file server,",network
+"Hi team, CRM freezes while saving a record, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 072 6025126, EMP-6952)",application
+"Hi team, account disabled after leave, thanks.",access
+"Hello, cannot reach the file server, it is blocking my work.",network
+"Urgent: system is slow and I cannot work, can someone check?",application
+"Hi team, docking station does not detect the monitor, can someone check?",hardware
+"Urgent: Teams will not start after update, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 072 3384710, EMP-7910)",application
+"Teams will not start after update, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 071 9966085, EMP-6761)",application
+"After yesterday's update printer is jamming, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 079 9164301, EMP-2873)",hardware
+"Hello, no network in the meeting room, Regards, Ashan Fernando (ashan.fernando@example.com, 079 3484601, EMP-8041)",network
+"Urgent: DNS lookup fails for the intranet, thanks.",network
+"battery drains in an hour, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 075 1978112, EMP-5355)",hardware
+"Urgent: account disabled after leave, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 079 4784650, EMP-3664)",access
+"Hi team, payroll app shows error 500,",application
+"Urgent: MFA code is not arriving, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 072 8292657, EMP-5521)",access
+"permission denied on the HR portal, it is blocking my work. Regards, Nimali Silva (nimali.silva@example.com, 072 7907345, EMP-8248)",access
+"need access to the finance shared folder, thanks. Regards, Kamal Perera (kamal.perera@example.com, 073 9302838, EMP-7322)",access
+"After yesterday's update getting an error again, thanks. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 075 3218589, EMP-1673)",application
+"After yesterday's update Excel crashes when opening large files, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 075 1783099, EMP-5382)",application
+"Hello, internet drops during calls, can someone check?",network
+"Urgent: no network in the meeting room, it is blocking my work.",network
+"Hi team, VPN keeps disconnecting, can someone check?",network
+"After yesterday's update VPN keeps disconnecting, thanks. Regards, Kamal Perera (kamal.perera@example.com, 077 2970754, EMP-3522)",network
+"Teams will not start after update, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 079 9776515, EMP-6604)",application
+"Since this morning password expired and I am locked out, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 073 2627170, EMP-1421)",access
+"Since this morning laptop screen is flickering, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 073 9809723, EMP-5953)",hardware
+"Urgent: docking station does not detect the monitor, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 070 3371859, EMP-3019)",hardware
+"Since this morning DNS lookup fails for the intranet, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 073 8309439, EMP-7560)",network
+"account disabled after leave, it is blocking my work. Regards, Nimali Silva (nimali.silva@example.com, 076 2498726, EMP-2678)",access
+"cannot sign in to email, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 071 1018225, EMP-4496)",access
+"Since this morning DNS lookup fails for the intranet, Regards, Kamal Perera (kamal.perera@example.com, 075 6557278, EMP-2795)",network
+"After yesterday's update system is slow and I cannot work, can someone check?",access
+"After yesterday's update password expired and I am locked out, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 074 1781180, EMP-2218)",access
+"DNS lookup fails for the intranet, it is blocking my work.",network
+"Since this morning account disabled after leave, please help.",access
+"CRM freezes while saving a record, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 072 1455856, EMP-1958)",application
+"Urgent: battery drains in an hour, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 079 1406123, EMP-5994)",hardware
+"account disabled after leave, Regards, Kamal Perera (kamal.perera@example.com, 075 6309530, EMP-3162)",access
+"Since this morning Teams will not start after update, thanks.",application
+"After yesterday's update WiFi is very slow on floor 3, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 071 9937326, EMP-3060)",network
+"report export button does nothing,",application
+"Since this morning software installation fails, it is blocking my work.",application
+"cannot reach the file server, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 077 8419020, EMP-5961)",network
+"After yesterday's update internet drops during calls, it is blocking my work. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 073 4374754, EMP-6107)",network
+"Hello, mouse stopped working, thanks. Regards, Nimali Silva (nimali.silva@example.com, 074 4962709, EMP-8944)",hardware
+"After yesterday's update DNS lookup fails for the intranet, please help. Regards, Nimali Silva (nimali.silva@example.com, 075 8979730, EMP-9214)",network
+"Since this morning WiFi is very slow on floor 3, Regards, Ashan Fernando (ashan.fernando@example.com, 074 9123194, EMP-4150)",network
+"Urgent: docking station does not detect the monitor, it is blocking my work.",hardware
+"Hi team, Excel crashes when opening large files, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 078 9836267, EMP-3010)",application
+"After yesterday's update laptop screen is flickering, please help. Regards, Kamal Perera (kamal.perera@example.com, 073 9702386, EMP-9812)",hardware
+"password expired and I am locked out, please help. Regards, Nimali Silva (nimali.silva@example.com, 076 9430894, EMP-6095)",access
+"After yesterday's update docking station does not detect the monitor, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 078 6343290, EMP-5440)",hardware
+"Hello, WiFi is very slow on floor 3, please help. Regards, Nimali Silva (nimali.silva@example.com, 072 3564729, EMP-2234)",network
+"Hi team, MFA code is not arriving,",access
+"Hi team, VPN keeps disconnecting, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 078 9854536, EMP-7934)",network
+"Hello, cannot reach the file server, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 076 8669093, EMP-2029)",network
+"battery drains in an hour, Regards, Kamal Perera (kamal.perera@example.com, 071 6021328, EMP-6289)",hardware
+"Hello, system is slow and I cannot work, thanks. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 070 8407471, EMP-6841)",application
+"Since this morning cannot sign in to email, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 076 7294347, EMP-8405)",access
+"Urgent: laptop screen is flickering, can someone check?",hardware
+"Urgent: docking station does not detect the monitor, Regards, Kamal Perera (kamal.perera@example.com, 078 7501017, EMP-4110)",hardware
+"Hello, report export button does nothing, can someone check?",application
+"After yesterday's update account disabled after leave, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 076 1582647, EMP-9226)",access
+"Since this morning cannot sign in to email, can someone check?",access
+"After yesterday's update internet drops during calls, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 070 5436878, EMP-9791)",network
+"Hi team, internet drops during calls, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 076 9633492, EMP-1018)",network
+"After yesterday's update battery drains in an hour, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 076 3218169, EMP-2778)",hardware
+"Hi team, DNS lookup fails for the intranet, please help.",network
+"After yesterday's update software installation fails, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 078 6162867, EMP-9186)",application
+"Hello, internet drops during calls, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 073 8628588, EMP-6355)",network
+"Hello, Teams will not start after update, it is blocking my work.",application
+"Since this morning permission denied on the HR portal, it is blocking my work.",access
+"Hi team, no network in the meeting room, please help.",network
+"cannot reach the file server, thanks. Regards, Kamal Perera (kamal.perera@example.com, 074 7319630, EMP-6381)",network
+"Hello, need access to the finance shared folder, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 076 6473593, EMP-6211)",access
+"Hi team, internet drops during calls, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 070 6294819, EMP-6080)",network
+"Hi team, password expired and I am locked out, it is blocking my work.",access
+"After yesterday's update battery drains in an hour, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 073 4450430, EMP-6187)",hardware
+"Hi team, CRM freezes while saving a record, please help.",application
+"Hi team, report export button does nothing, please help.",application
+"Hello, DNS lookup fails for the intranet, Regards, Ashan Fernando (ashan.fernando@example.com, 074 5187788, EMP-2858)",network
+"Hello, software installation fails, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 075 3121873, EMP-8223)",application
+"After yesterday's update software installation fails, thanks. Regards, Nimali Silva (nimali.silva@example.com, 073 1816752, EMP-5635)",application
+"Urgent: WiFi is very slow on floor 3,",network
+"After yesterday's update laptop screen is flickering, please help.",hardware
+"Urgent: DNS lookup fails for the intranet, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 072 6080553, EMP-9740)",network
+"Hi team, battery drains in an hour, it is blocking my work.",hardware
+"WiFi is very slow on floor 3, thanks. Regards, Nimali Silva (nimali.silva@example.com, 073 6647119, EMP-2674)",network
+"Hello, DNS lookup fails for the intranet,",network
+"software installation fails, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 079 1097397, EMP-6397)",application
+"Hi team, no network in the meeting room, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 078 3607983, EMP-5462)",network
+"Hello, cannot sign in to email, it is blocking my work. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 078 1336422, EMP-1145)",access
+"Since this morning DNS lookup fails for the intranet, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 074 8617381, EMP-2166)",network
+"Urgent: cannot reach the file server, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 079 7724045, EMP-2140)",network
+"After yesterday's update report export button does nothing,",application
+"After yesterday's update account disabled after leave, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 071 1942342, EMP-4811)",access
+"Hi team, need access to the finance shared folder, please help.",access
+"Hello, battery drains in an hour, it is blocking my work.",hardware
+"Hi team, MFA code is not arriving, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 071 3757404, EMP-4996)",access
+"Hi team, CRM freezes while saving a record, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 070 9770751, EMP-3511)",application
+"Since this morning payroll app shows error 500, thanks.",application
+"Hi team, account disabled after leave, please help. Regards, Nimali Silva (nimali.silva@example.com, 078 9703982, EMP-4621)",access
+"After yesterday's update payroll app shows error 500, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 077 3165880, EMP-3839)",application
+"payroll app shows error 500, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 071 9357316, EMP-1438)",application
+"Since this morning cannot sign in to email, Regards, Kamal Perera (kamal.perera@example.com, 072 3304606, EMP-4281)",access
+"Since this morning mouse stopped working, can someone check?",hardware
+"Urgent: getting an error again,",hardware
+"Hi team, account disabled after leave, Regards, Nimali Silva (nimali.silva@example.com, 073 1156104, EMP-5933)",access
+"docking station does not detect the monitor,",hardware
+"Since this morning no network in the meeting room, it is blocking my work.",network
+"Since this morning permission denied on the HR portal, Regards, Kamal Perera (kamal.perera@example.com, 075 6905327, EMP-8501)",access
+"Hi team, DNS lookup fails for the intranet, it is blocking my work. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 072 4589533, EMP-2052)",network
+"After yesterday's update DNS lookup fails for the intranet,",network
+"Urgent: printer is jamming,",hardware
+"Hello, system is slow and I cannot work, Regards, Kamal Perera (kamal.perera@example.com, 078 7049927, EMP-2108)",network
+"Hello, report export button does nothing, it is blocking my work.",application
+"Since this morning permission denied on the HR portal, thanks.",access
+"Since this morning cannot sign in to email, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 073 3941912, EMP-7199)",access
+"Since this morning Excel crashes when opening large files, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 079 6918393, EMP-5660)",application
+"After yesterday's update Excel crashes when opening large files, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 075 1451304, EMP-6591)",application
+"Urgent: cannot sign in to email, Regards, Ashan Fernando (ashan.fernando@example.com, 073 8433377, EMP-4695)",access
+"Hi team, VPN keeps disconnecting, it is blocking my work.",network
+"After yesterday's update cannot reach the file server, can someone check?",network
+"After yesterday's update WiFi is very slow on floor 3, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 078 8031780, EMP-3531)",network
+"software installation fails, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 076 7993768, EMP-6902)",application
+"Urgent: keyboard keys are stuck, please help. Regards, Kamal Perera (kamal.perera@example.com, 074 8550780, EMP-8719)",hardware
+"Urgent: docking station does not detect the monitor, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 075 4085559, EMP-9171)",hardware
+"Excel crashes when opening large files, please help.",application
+"Urgent: no network in the meeting room, please help.",network
+"password expired and I am locked out, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 072 1868846, EMP-7493)",access
+"Hi team, account disabled after leave,",access
+"Hello, cannot sign in to email, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 071 4070977, EMP-7116)",access
+"Since this morning CRM freezes while saving a record, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 072 8990200, EMP-4519)",application
+"Hi team, password expired and I am locked out, thanks. Regards, Kamal Perera (kamal.perera@example.com, 075 7655572, EMP-6347)",access
+"Urgent: need access to the finance shared folder, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 073 3828735, EMP-3595)",access
+"After yesterday's update cannot reach the file server, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 073 3049499, EMP-8450)",network
+"Hi team, cannot reach the file server, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 073 7084862, EMP-2627)",network
+"keyboard keys are stuck, thanks.",hardware
+"Urgent: docking station does not detect the monitor, thanks. Regards, Nimali Silva (nimali.silva@example.com, 070 9820377, EMP-7933)",hardware
+"Hello, payroll app shows error 500, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 077 7851404, EMP-5166)",application
+"Urgent: password expired and I am locked out, it is blocking my work.",access
+"Hello, software installation fails,",application
+"Since this morning laptop screen is flickering, Regards, Nimali Silva (nimali.silva@example.com, 072 9068540, EMP-4245)",hardware
+"Hello, printer is jamming, it is blocking my work.",hardware
+"Urgent: cannot sign in to email, please help.",access
+"Hi team, docking station does not detect the monitor, Regards, Nimali Silva (nimali.silva@example.com, 077 3019442, EMP-9490)",hardware
+"Since this morning need access to the finance shared folder, it is blocking my work.",access
+"After yesterday's update payroll app shows error 500, it is blocking my work.",application
+"Since this morning DNS lookup fails for the intranet, it is blocking my work.",network
+"Hi team, VPN keeps disconnecting, thanks.",network
+"After yesterday's update WiFi is very slow on floor 3, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 079 5204819, EMP-3240)",network
+"Since this morning system is slow and I cannot work, it is blocking my work. Regards, Nimali Silva (nimali.silva@example.com, 076 9419134, EMP-8726)",network
+"Hello, WiFi is very slow on floor 3, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 078 9833734, EMP-1618)",network
+"Since this morning MFA code is not arriving, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 079 8936405, EMP-1613)",access
+"Hi team, Teams will not start after update, please help. Regards, Kamal Perera (kamal.perera@example.com, 072 9327014, EMP-3465)",application
+"battery drains in an hour, please help. Regards, Kamal Perera (kamal.perera@example.com, 074 9937987, EMP-8552)",hardware
+"Urgent: account disabled after leave, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 072 1661769, EMP-5760)",access
+"Hello, MFA code is not arriving, it is blocking my work.",access
+"After yesterday's update cannot sign in to email, can someone check?",access
+"Urgent: VPN keeps disconnecting, it is blocking my work.",network
+"Since this morning laptop screen is flickering, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 072 3699938, EMP-5178)",hardware
+"Hi team, mouse stopped working, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 078 2629390, EMP-2658)",hardware
+"Hi team, internet drops during calls,",network
+"Urgent: docking station does not detect the monitor, can someone check?",hardware
+"Since this morning Excel crashes when opening large files, thanks.",application
+"Hello, Teams will not start after update, thanks.",application
+"Urgent: printer is jamming, can someone check?",hardware
+"Hello, no network in the meeting room, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 073 5558623, EMP-6502)",network
+"Hi team, keyboard keys are stuck,",hardware
+"Since this morning mouse stopped working, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 077 3430151, EMP-3745)",hardware
+"Since this morning no network in the meeting room, thanks.",network
+"Hi team, no network in the meeting room, it is blocking my work.",network
+"Since this morning software installation fails, Regards, Ashan Fernando (ashan.fernando@example.com, 076 7548160, EMP-6282)",application
+"Hi team, cannot reach the file server, thanks.",network
+"battery drains in an hour, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 074 8561977, EMP-3947)",hardware
+"After yesterday's update account disabled after leave,",access
+"report export button does nothing, Regards, Kamal Perera (kamal.perera@example.com, 078 4029442, EMP-7822)",application
+"Hello, CRM freezes while saving a record,",application
+"Hello, internet drops during calls, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 073 8935169, EMP-7669)",network
+"Hi team, software installation fails, thanks. Regards, Kamal Perera (kamal.perera@example.com, 071 3201710, EMP-1284)",application
+"After yesterday's update getting an error again, can someone check?",hardware
+"Since this morning printer is jamming, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 077 1827302, EMP-9980)",hardware
+"Hi team, cannot sign in to email, Regards, Nimali Silva (nimali.silva@example.com, 075 6469119, EMP-4228)",access
+"Since this morning DNS lookup fails for the intranet, thanks.",network
+"Since this morning CRM freezes while saving a record, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 071 3050009, EMP-5107)",application
+"Hi team, mouse stopped working,",hardware
+"password expired and I am locked out, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 076 3790695, EMP-7783)",access
+"Since this morning software installation fails, it is blocking my work. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 079 4731363, EMP-3440)",application
+"Urgent: need access to the finance shared folder, it is blocking my work.",access
+"After yesterday's update need access to the finance shared folder, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 074 8339797, EMP-4909)",access
+"Hi team, CRM freezes while saving a record, please help. Regards, Nimali Silva (nimali.silva@example.com, 077 9137735, EMP-8724)",application
+"Hello, VPN keeps disconnecting, please help.",network
+"Hello, battery drains in an hour, please help.",hardware
+"Urgent: Teams will not start after update, it is blocking my work. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 070 3052321, EMP-9970)",application
+"Hi team, payroll app shows error 500, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 076 4354702, EMP-7152)",application
+"After yesterday's update mouse stopped working,",hardware
+"no network in the meeting room, thanks. Regards, Kamal Perera (kamal.perera@example.com, 071 8229768, EMP-3194)",network
+"Since this morning cannot sign in to email, thanks. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 072 6938182, EMP-4517)",access
+"Since this morning Excel crashes when opening large files, please help.",application
+"Since this morning battery drains in an hour, it is blocking my work.",hardware
+"Hi team, internet drops during calls, please help.",network
+"Since this morning MFA code is not arriving, please help.",access
+"Hi team, something is not working on my computer, please help.",access
+"cannot sign in to email, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 072 3348114, EMP-9954)",access
+"After yesterday's update Excel crashes when opening large files, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 072 4056945, EMP-7438)",application
+"Hi team, printer is jamming, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 076 6880713, EMP-2600)",hardware
+"no network in the meeting room, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 075 6266630, EMP-3041)",network
+"mouse stopped working, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 077 8949832, EMP-3253)",hardware
+"Since this morning DNS lookup fails for the intranet, can someone check?",network
+"After yesterday's update internet drops during calls, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 072 8963715, EMP-8373)",network
+"Hello, software installation fails, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 072 5302460, EMP-4868)",application
+"Hi team, system is slow and I cannot work, please help.",application
+"Hello, mouse stopped working,",hardware
+"Hi team, account disabled after leave, can someone check?",access
+"Hello, DNS lookup fails for the intranet, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 070 9722815, EMP-9821)",network
+"Hi team, need access to the finance shared folder, thanks. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 073 3480985, EMP-5225)",access
+"Urgent: Excel crashes when opening large files, thanks.",application
+"Hello, VPN keeps disconnecting, thanks.",network
+"software installation fails,",application
+"Since this morning CRM freezes while saving a record, please help.",application
+"Urgent: Teams will not start after update, please help.",application
+"Hello, system is slow and I cannot work, it is blocking my work.",hardware
+"Hello, payroll app shows error 500, Regards, Kamal Perera (kamal.perera@example.com, 075 8224612, EMP-2867)",application
+"Hi team, password expired and I am locked out, please help.",access
+"After yesterday's update permission denied on the HR portal, Regards, Kamal Perera (kamal.perera@example.com, 074 4446807, EMP-9482)",access
+"DNS lookup fails for the intranet, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 073 1981186, EMP-9883)",network
+"no network in the meeting room, Regards, Nimali Silva (nimali.silva@example.com, 074 4768844, EMP-4262)",network
+"DNS lookup fails for the intranet, can someone check?",network
+"Hi team, internet drops during calls, can someone check?",network
+"Hi team, printer is jamming, thanks.",hardware
+"Urgent: account disabled after leave, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 074 5703436, EMP-9054)",access
+"Urgent: Excel crashes when opening large files, Regards, Kamal Perera (kamal.perera@example.com, 076 7097414, EMP-2479)",application
+"Hi team, cannot reach the file server, Regards, Kamal Perera (kamal.perera@example.com, 070 5901239, EMP-3068)",network
+"Since this morning CRM freezes while saving a record, thanks. Regards, Kamal Perera (kamal.perera@example.com, 078 4789081, EMP-1054)",application
+"Hello, permission denied on the HR portal, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 078 8023480, EMP-9773)",access
+"Since this morning battery drains in an hour, can someone check?",hardware
+"Hi team, keyboard keys are stuck, it is blocking my work.",hardware
+"Hello, Teams will not start after update, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 078 3768343, EMP-8187)",application
+"After yesterday's update DNS lookup fails for the intranet, please help.",network
+"Hello, WiFi is very slow on floor 3,",network
+"Since this morning Excel crashes when opening large files, Regards, Nimali Silva (nimali.silva@example.com, 079 8943827, EMP-8581)",application
+"Since this morning mouse stopped working, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 071 3579573, EMP-1389)",hardware
+"Since this morning password expired and I am locked out, please help. Regards, Kamal Perera (kamal.perera@example.com, 071 3376915, EMP-6707)",access
+"Hello, Teams will not start after update, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 078 6059333, EMP-2990)",application
+"After yesterday's update VPN keeps disconnecting, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 076 9580255, EMP-2894)",network
+"Urgent: CRM freezes while saving a record, it is blocking my work.",application
+"MFA code is not arriving, thanks.",access
+"After yesterday's update cannot reach the file server, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 079 6643410, EMP-9311)",network
+"Urgent: account disabled after leave, it is blocking my work. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 070 4832222, EMP-4675)",access
+"After yesterday's update cannot reach the file server,",network
+"After yesterday's update cannot reach the file server, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 076 6790398, EMP-3399)",network
+"DNS lookup fails for the intranet, Regards, Kamal Perera (kamal.perera@example.com, 078 4786141, EMP-4814)",network
+"Hi team, Excel crashes when opening large files, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 079 7069317, EMP-8872)",application
+"Hello, payroll app shows error 500, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 076 3184382, EMP-8066)",application
+"Hello, software installation fails, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 078 9812402, EMP-5125)",application
+"CRM freezes while saving a record, please help. Regards, Nimali Silva (nimali.silva@example.com, 071 1208423, EMP-7662)",application
+"Hi team, battery drains in an hour, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 077 2615677, EMP-8370)",hardware
+"After yesterday's update VPN keeps disconnecting, Regards, Nimali Silva (nimali.silva@example.com, 070 2191066, EMP-1964)",network
+"payroll app shows error 500,",application
+"report export button does nothing, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 076 2328472, EMP-8825)",application
+"Hi team, permission denied on the HR portal, please help.",access
+"Urgent: no network in the meeting room, please help. Regards, Nimali Silva (nimali.silva@example.com, 078 8526486, EMP-3296)",network
+"Urgent: internet drops during calls, it is blocking my work.",network
+"Urgent: docking station does not detect the monitor, please help. Regards, Nimali Silva (nimali.silva@example.com, 078 2801733, EMP-3061)",hardware
+"After yesterday's update printer is jamming, can someone check?",hardware
+"Since this morning internet drops during calls, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 077 7705062, EMP-4997)",network
+"Urgent: permission denied on the HR portal, it is blocking my work.",access
+"After yesterday's update permission denied on the HR portal, please help. Regards, Nimali Silva (nimali.silva@example.com, 075 3790696, EMP-1725)",access
+"Hi team, DNS lookup fails for the intranet, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 077 8416270, EMP-7785)",network
+"Hello, WiFi is very slow on floor 3, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 072 8870361, EMP-8349)",network
+"Urgent: DNS lookup fails for the intranet,",network
+"Urgent: internet drops during calls, thanks. Regards, Kamal Perera (kamal.perera@example.com, 077 1325197, EMP-9837)",network
+"Urgent: cannot sign in to email, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 079 7569981, EMP-1530)",access
+"Since this morning mouse stopped working,",hardware
+"Urgent: no network in the meeting room, thanks. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 074 8609207, EMP-2195)",network
+"Hello, mouse stopped working, Regards, Ashan Fernando (ashan.fernando@example.com, 070 1635269, EMP-8917)",hardware
+"Urgent: VPN keeps disconnecting, please help.",network
+"After yesterday's update software installation fails, it is blocking my work.",application
+"After yesterday's update keyboard keys are stuck, please help.",hardware
+"Since this morning Teams will not start after update, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 076 5215523, EMP-9443)",application
+"Hi team, WiFi is very slow on floor 3,",network
+"Hello, account disabled after leave, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 071 8351204, EMP-8412)",access
+"Hi team, internet drops during calls, it is blocking my work.",network
+"cannot sign in to email, thanks. Regards, Nimali Silva (nimali.silva@example.com, 076 6367620, EMP-5444)",access
+"Since this morning no network in the meeting room, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 071 5918715, EMP-6925)",network
+"password expired and I am locked out,",access
+"Hello, password expired and I am locked out, thanks. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 077 9665455, EMP-7126)",access
+"Hello, software installation fails, thanks. Regards, Nimali Silva (nimali.silva@example.com, 078 4685993, EMP-6556)",application
+"Hi team, MFA code is not arriving, please help. Regards, Nimali Silva (nimali.silva@example.com, 071 9829762, EMP-6978)",access
+"Urgent: Excel crashes when opening large files, thanks. Regards, Kamal Perera (kamal.perera@example.com, 078 6324793, EMP-7258)",application
+"Urgent: cannot reach the file server, please help.",network
+"Hello, no network in the meeting room,",network
+"keyboard keys are stuck, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 079 3211157, EMP-2522)",hardware
+"Since this morning CRM freezes while saving a record, can someone check?",application
+"WiFi is very slow on floor 3, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 078 9196204, EMP-5114)",network
+"Hi team, CRM freezes while saving a record, it is blocking my work.",application
+"docking station does not detect the monitor, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 078 9535166, EMP-8300)",hardware
+"Since this morning MFA code is not arriving, thanks. Regards, Kamal Perera (kamal.perera@example.com, 071 8691502, EMP-6869)",access
+"Hello, cannot sign in to email, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 078 9757456, EMP-7125)",access
+"Hi team, permission denied on the HR portal, thanks.",access
+"printer is jamming, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 071 3808418, EMP-9814)",hardware
+"Since this morning docking station does not detect the monitor, can someone check?",hardware
+"Hi team, WiFi is very slow on floor 3, can someone check?",network
+"After yesterday's update software installation fails,",application
+"Hello, need access to the finance shared folder, it is blocking my work.",access
+"Hello, Excel crashes when opening large files, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 076 6709506, EMP-3671)",application
+"Hello, account disabled after leave, please help. Regards, Nimali Silva (nimali.silva@example.com, 073 7866576, EMP-9849)",access
+"Since this morning MFA code is not arriving, can someone check?",access
+"Hi team, software installation fails, it is blocking my work.",application
+"Hi team, cannot reach the file server, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 078 6555772, EMP-1452)",network
+"docking station does not detect the monitor, it is blocking my work. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 077 9467953, EMP-2475)",hardware
+"Hello, laptop screen is flickering, can someone check?",hardware
+"After yesterday's update keyboard keys are stuck, Regards, Ashan Fernando (ashan.fernando@example.com, 075 8590070, EMP-8331)",hardware
+"Urgent: cannot sign in to email, thanks. Regards, Nimali Silva (nimali.silva@example.com, 073 2137407, EMP-6742)",access
+"Urgent: report export button does nothing, thanks.",application
+"something is not working on my computer, Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 079 5667265, EMP-1106)",network
+"MFA code is not arriving, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 070 3733132, EMP-4511)",access
+"software installation fails, please help.",application
+"Since this morning printer is jamming, it is blocking my work.",hardware
+"Since this morning battery drains in an hour, please help.",hardware
+"Since this morning internet drops during calls, it is blocking my work.",network
+"Hello, battery drains in an hour, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 075 8779334, EMP-1519)",hardware
+"Since this morning printer is jamming, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 079 3556763, EMP-6971)",hardware
+"Urgent: CRM freezes while saving a record, it is blocking my work. Regards, Kamal Perera (kamal.perera@example.com, 070 7019442, EMP-5273)",application
+"Hello, keyboard keys are stuck, please help.",hardware
+"no network in the meeting room, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 071 5159166, EMP-4681)",network
+"Hi team, keyboard keys are stuck, thanks.",hardware
+"Hi team, Teams will not start after update, please help. Regards, Nimali Silva (nimali.silva@example.com, 073 6157791, EMP-3053)",application
+"Hello, internet drops during calls, it is blocking my work.",network
+"After yesterday's update account disabled after leave, it is blocking my work.",access
+"Hello, Excel crashes when opening large files, thanks. Regards, Nimali Silva (nimali.silva@example.com, 070 1906432, EMP-6966)",application
+"laptop screen is flickering,",hardware
+"Since this morning laptop screen is flickering, please help.",hardware
+"Hello, report export button does nothing, please help.",application
+"After yesterday's update cannot reach the file server, Regards, Nimali Silva (nimali.silva@example.com, 077 3055576, EMP-5382)",network
+"Hello, report export button does nothing, thanks. Regards, Ashan Fernando (ashan.fernando@example.com, 071 8816533, EMP-2807)",application
+"After yesterday's update getting an error again, can someone check? Regards, Nimali Silva (nimali.silva@example.com, 079 3843451, EMP-1590)",hardware
+"Hi team, report export button does nothing, Regards, Kamal Perera (kamal.perera@example.com, 077 5251016, EMP-6823)",application
+"Hi team, cannot sign in to email, it is blocking my work.",access
+"Since this morning something is not working on my computer, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 075 7668663, EMP-2315)",network
+"Urgent: report export button does nothing, please help. Regards, Kamal Perera (kamal.perera@example.com, 077 5998957, EMP-1085)",application
+"docking station does not detect the monitor, can someone check? Regards, Ashan Fernando (ashan.fernando@example.com, 071 1881193, EMP-3745)",hardware
+"After yesterday's update no network in the meeting room, thanks.",network
+"docking station does not detect the monitor, it is blocking my work.",hardware
+"After yesterday's update no network in the meeting room,",network
+"internet drops during calls,",network
+"Since this morning docking station does not detect the monitor, it is blocking my work. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 074 6144785, EMP-6641)",hardware
+"Hi team, keyboard keys are stuck, thanks. Regards, Nimali Silva (nimali.silva@example.com, 074 8434998, EMP-3071)",hardware
+"After yesterday's update docking station does not detect the monitor,",hardware
+"Urgent: keyboard keys are stuck, please help.",hardware
+"Hello, mouse stopped working, thanks.",hardware
+"After yesterday's update laptop screen is flickering, thanks.",hardware
+"Hi team, mouse stopped working, thanks.",hardware
+"Urgent: WiFi is very slow on floor 3, thanks.",network
+"mouse stopped working, can someone check?",hardware
+"no network in the meeting room, thanks. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 070 6448705, EMP-3815)",network
+"Hi team, password expired and I am locked out, thanks. Regards, Kamal Perera (kamal.perera@example.com, 071 6110305, EMP-9328)",access
+"Urgent: permission denied on the HR portal,",access
+"After yesterday's update battery drains in an hour, Regards, Kamal Perera (kamal.perera@example.com, 072 9294125, EMP-8192)",hardware
+"Hello, permission denied on the HR portal, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 073 6350316, EMP-6253)",access
+"Since this morning report export button does nothing, thanks.",application
+"something is not working on my computer,",network
+"Urgent: getting an error again, please help.",access
+"Since this morning docking station does not detect the monitor, it is blocking my work. Regards, Nimali Silva (nimali.silva@example.com, 079 4001408, EMP-7802)",hardware
+"Hello, payroll app shows error 500,",application
+"Hi team, Excel crashes when opening large files, Regards, Nimali Silva (nimali.silva@example.com, 072 5287493, EMP-2468)",application
+"Since this morning VPN keeps disconnecting, please help. Regards, Ashan Fernando (ashan.fernando@example.com, 073 7478792, EMP-2337)",network
+"Hello, VPN keeps disconnecting, please help. Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 075 3728882, EMP-7065)",network
+"After yesterday's update WiFi is very slow on floor 3, can someone check? Regards, Kamal Perera (kamal.perera@example.com, 075 5960015, EMP-6021)",network
+"After yesterday's update mouse stopped working, can someone check?",hardware
+"Hello, laptop screen is flickering, it is blocking my work. Regards, Ashan Fernando (ashan.fernando@example.com, 077 8960796, EMP-1582)",hardware
+"After yesterday's update printer is jamming, it is blocking my work. Regards, Nimali Silva (nimali.silva@example.com, 074 5268417, EMP-2111)",hardware
+"After yesterday's update CRM freezes while saving a record, thanks.",application
+"Urgent: account disabled after leave, please help.",access
+"Hello, account disabled after leave, can someone check? Regards, Dilini Jayasuriya (dilini.jayasuriya@example.com, 073 4780654, EMP-5927)",access
+"Hi team, WiFi is very slow on floor 3, Regards, Nimali Silva (nimali.silva@example.com, 076 3011363, EMP-5033)",network
+"Hello, battery drains in an hour, Regards, Nimali Silva (nimali.silva@example.com, 077 7439371, EMP-2082)",hardware
